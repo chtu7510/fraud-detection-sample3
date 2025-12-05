@@ -1,0 +1,17 @@
+pandas
+numpy
+grpcio
+grpcio-tools
+fastapi
+uvicorn
+requests
+aiokafka
+streamlit
+kafka-python
+redis
+psycopg2-binary
+scikit-learn
+joblib
+xgboost
+apache-beam[gcp]
+prometheus-client
